@@ -11,6 +11,18 @@
 <style>
 html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
 
+.sidebar {
+  height: 100%; /* Full-height: remove this if you want "auto" height */
+  width: 320px; /* Set the width of the sidebar */
+  position: fixed; /* Fixed Sidebar (stay in place on scroll) */
+  z-index: 1; /* Stay on top */
+  top: 0; /* Stay at the top */
+  left: 0;
+  background-color: white;
+  overflow-x: hidden; /* Disable horizontal scroll */
+  padding-top: 20px;
+}
+
 /* The grid: Three equal columns that floats next to each other */
 .column {
   float: left;
@@ -53,7 +65,7 @@ html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
   <div class="w3-row-padding">
   
     <!-- Left Column -->
-    <div class="w3-col" style="width:350px">
+    <div class="w3-sidebar">
     
       <div class="w3-white w3-text-black w3-card-4">
         <div class="w3-display-container">
@@ -79,7 +91,7 @@ html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
     </div>
 
     <!-- Right Column -->
-    <div class="w3-col" style="min-width:350px">
+    <div class="w3-rest">
 
       <div class="w3-display-container w3-center" style="width:85%;margin:auto;">
           <img src="fullMovie1.gif" style="width:100%" alt="Movie">
